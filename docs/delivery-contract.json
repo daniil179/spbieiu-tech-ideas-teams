@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-07T17:51:36.261098+03:00",
+  "telegram_mode": "local HTTP mock, not api.telegram.org",
+  "smtp_mode": "real local SMTP server",
+  "notification_id": 25,
+  "elapsed_ms": 61.87,
+  "deliveries": [
+    {
+      "channel": "email",
+      "state": "sent",
+      "attempts": 1
+    },
+    {
+      "channel": "telegram",
+      "state": "sent",
+      "attempts": 1
+    }
+  ],
+  "messages_received": 2,
+  "telegram_methods": [
+    "sendMessage",
+    "sendMessage",
+    "sendMessage",
+    "sendMessage",
+    "sendMessage"
+  ],
+  "one_time_link_reuse": "rejected",
+  "commands": "start, ideas verified"
+}
